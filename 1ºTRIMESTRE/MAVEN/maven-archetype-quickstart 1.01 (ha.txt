@@ -1,0 +1,3 @@
+maven-archetype-quickstart 1.01 (haoxuer)
+
+New--> Maven Project --> desmarcar default --> Next -->elegir arqueotipo --> next --> ids

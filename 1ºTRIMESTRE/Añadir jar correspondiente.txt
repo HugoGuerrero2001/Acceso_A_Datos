@@ -1,0 +1,18 @@
+Añadir jar correspondiente
+
+Gestión pedidos:
+BD: SQLite / PostgreeSQL
+
+Pedidos: 
+TABLA--> ID clave única
+	nº pedido (no duplicadas)
+	nombre cliente
+	importe
+
+añadir vista/controlador + DAO.java
+
+1)Alta pedidos
+2)Visualizar pedido nº pedido
+3)Ver todos los pedidos
+4)Modificar importe
+5)Borrar pedido por nº pedido

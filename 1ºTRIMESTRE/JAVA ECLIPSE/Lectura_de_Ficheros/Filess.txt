@@ -1,0 +1,5 @@
+esto es un fichero de texto
+que vamos a leer de forma secuencial
+linea a linea
+
+hola

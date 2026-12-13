@@ -1,0 +1,68 @@
+******************************
+CONTENIDO MINIMO PARA APROBAR
+******************************
+pom dependencias, siempre las mismas
+cfg tener todo solo de SQLite
+HibernateUtil nos lo da
+
+----------------------------------------------------------------
+OnetoONe:						        
+----------------------------------------------------------------
+actualizar user por setters y getters y luego commit
+borrar users: por id con remove, pasándole el objeto con find
+
+-----------------------------------------------------------------
+OneToMany:
+-----------------------------------------------------------------
+dar de alta coche
+dar de alta la reparación
+crear reparaciones con listas
+al ser lista, se coge con get y se añade con add
+buscar coche por id y listar
+buscar por posición en la lista (getlista + remove)
+borrar por id con find
+modificar con getters y setters: coche.setColor("Azul");
+
+---------------------------------
+LAS ÚNICAS QUERYS SON DEL SELECT
+---------------------------------
+
+*********************************************************************************************************************
+//APROBAR
+/*MENU + validaciones ej: 1234AB que tenga el formato o la fecha YYYY-mm-dd
+		 * 
+		System.out.println("1. Insertar coche nuevo...");
+		System.out.println("2. Asignar nueva repación a vehículo por matrícula");
+		System.out.println("3. Buscar Coche por matrícula y listado de reparaciones");
+		System.out.println("4. Mostrar todos los vehiculos en la bbdd");
+		System.out.println("5. Salir");*/
+		
+		
+		/*MÁS DE UN CINCO, SUBIR NOTA
+		 * 
+		-Control de duplicados, ej: matrícula (por SELECT)
+		-Borrar por id o por matrícula (con query de select)
+		-Modificar x (color), tengo que tener el objeto seleccionado de Hibernate, 
+		necesito una query de select o un find, dependiendo si es un id(find) y si es matricula(query select)
+		*/
+
+*********************************************************************************************************************
+
+//////////////////////////////////////
+Dependencias del pom.xml
+---------------------------------------
+<!-- Hibernate ORM v6 community dialects -->
+<dependency>
+    <groupId>org.hibernate.orm</groupId>
+    <artifactId>hibernate-community-dialects</artifactId>
+    <version>6.6.1.Final</version>
+</dependency>
+
+<!-- Source: https://mvnrepository.com/artifact/org.xerial/sqlite-jdbc -->
+<dependency>
+    <groupId>org.xerial</groupId>
+    <artifactId>sqlite-jdbc</artifactId>
+    <version>3.53.4.0</version>
+    <scope>compile</scope>
+</dependency>
+-----------------------------------------

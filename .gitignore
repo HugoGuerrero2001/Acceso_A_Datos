@@ -1,0 +1,57 @@
+# ===== Windows =====
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ===== Java / Eclipse =====
+bin/
+*.class
+.metadata/
+.settings/
+.recommenders/
+*.log
+
+# ===== Android Studio =====
+.gradle/
+build/
+.idea/
+local.properties
+*.apk
+*.aab
+.cxx/
+.externalNativeBuild/
+captures/
+
+# ===== C# / Visual Studio / .NET MAUI =====
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+[Dd]ebug/
+[Rr]elease/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ===== Unity =====
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+
+# ===== Varios =====
+.vscode/
+*.tmp
+*.bak
+~$*jdk-*/
+jdk-*/
