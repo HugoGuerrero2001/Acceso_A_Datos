@@ -1,57 +1,80 @@
-# ===== Windows =====
-Thumbs.db
-desktop.ini
-$RECYCLE.BIN/
-*.lnk
+# ==========================================================
+# .gitignore para proyectos de 2º DAM
+# Cada línea es algo que Git NO sube. La / del final = carpeta
+# ==========================================================
 
-# ===== Java / Eclipse =====
-bin/
+# ---------- Java: JDK y librerías (pesan demasiado) ----------
+librerias/
+jdk*/
+jre*/
+
+# ---------- Java: ficheros compilados ----------
 *.class
-.metadata/
-.settings/
-.recommenders/
-*.log
+target/
+bin/
 
-# ===== Android Studio =====
+# ---------- Eclipse ----------
+.metadata/
+.recommenders/
+*.launch
+# .project, .classpath y .settings NO se ignoran: hacen falta para importar el proyecto en otro Eclipse
+
+# ---------- Bases de datos de prueba (se crean solas al ejecutar) ----------
+*.db
+*.sqlite
+*.sqlite3
+
+# ---------- Android Studio (PMDM) ----------
 .gradle/
 build/
-.idea/
 local.properties
-*.apk
-*.aab
+captures/
 .cxx/
 .externalNativeBuild/
-captures/
+*.apk
+*.aab
+.idea/
+*.iml
 
-# ===== C# / Visual Studio / .NET MAUI =====
+# ---------- Claves de firma (nunca se suben) ----------
+*.jks
+*.keystore
+
+# ---------- C# / .NET MAUI (Visual Studio) ----------
 obj/
 .vs/
 *.user
 *.suo
-*.cache
-[Dd]ebug/
-[Rr]elease/
 
-# ===== Python =====
-__pycache__/
-*.pyc
-.venv/
-venv/
-
-# ===== Unity =====
+# ---------- Unity ----------
 [Ll]ibrary/
 [Tt]emp/
 [Ll]ogs/
-[Oo]bj/
-[Bb]uild/
 [Bb]uilds/
 [Uu]ser[Ss]ettings/
-*.csproj
-*.sln
+[Mm]emoryCaptures/
 
-# ===== Varios =====
-.vscode/
-*.tmp
-*.bak
-~$*jdk-*/
-jdk-*/
+# ---------- Python (servicios) ----------
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ---------- Web ----------
+node_modules/
+
+# ---------- Contraseñas y configuración privada ----------
+.env
+
+# ---------- Basura de Windows y Mac ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---------- Comprimidos y temporales ----------
+*.zip
+*.rar
+*.7z
+*.log
+*.tmplibrerias/
+target/

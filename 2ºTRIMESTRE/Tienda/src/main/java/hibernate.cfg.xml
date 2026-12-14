@@ -1,0 +1,22 @@
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Conexión -->
+        <property name="hibernate.connection.driver_class">org.sqlite.JDBC</property> <!-- Qué driver usar -->
+        <property name="hibernate.connection.url">jdbc:sqlite:tienda.db</property> <!-- El fichero de la BD (se crea solo) -->
+        <property name="hibernate.dialect">org.hibernate.community.dialect.SQLiteDialect</property> <!-- Cómo hablar con SQLite -->
+
+        <!-- Ver el SQL por consola -->
+        <property name="hibernate.show_sql">true</property> <!-- Enseña el SQL que lanza Hibernate -->
+        <property name="hibernate.format_sql">true</property> <!-- Lo enseña ordenado -->
+
+        <!-- Tablas -->
+        <property name="hibernate.hbm2ddl.auto">update</property> <!-- Crea las tablas si no están y no borra los datos -->
+
+        <!-- Entidades: paquete.Clase -->
+        <mapping class="dam.Tienda.Cliente"/> <!-- Tiene que coincidir EXACTO con el paquete y la clase -->
+        <mapping class="dam.Tienda.Pedido"/>
+
+    </session-factory>
+</hibernate-configuration>
